@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+
+# Audio sinh bằng giọng macOS (npm run audio): chỉ dùng ở máy local, không commit, không xuất vào dist.
+public/audio/words/
+
+# Machine-specific environment overrides (may contain credentials).
+.env*.local

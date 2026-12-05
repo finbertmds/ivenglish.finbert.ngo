@@ -1,0 +1,93 @@
+[
+  {
+    "path": "/",
+    "fetchTime": "2026-12-05T00:35:24.687Z",
+    "lighthouseVersion": "13.7.0",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "formFactor": "mobile",
+    "throttlingMethod": "simulate",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "first-contentful-paint": {
+        "value": 752.3258000000001,
+        "unit": "millisecond",
+        "display": "0.8 s"
+      },
+      "largest-contentful-paint": {
+        "value": 752.3258000000001,
+        "unit": "millisecond",
+        "display": "0.8 s"
+      },
+      "cumulative-layout-shift": {
+        "value": 0,
+        "unit": "unitless",
+        "display": "0"
+      },
+      "total-blocking-time": {
+        "value": 5,
+        "unit": "millisecond",
+        "display": "10 ms"
+      }
+    },
+    "limitations": [
+      "Local Python static server; deployment latency, compression, CDN and real-user INP not measured.",
+      "Single mobile simulated-throttling lab run; scores vary."
+    ],
+    "remainingDiagnostics": [
+      "unused-javascript",
+      "cache-insight",
+      "document-latency-insight",
+      "network-dependency-tree-insight",
+      "render-blocking-insight"
+    ]
+  },
+  {
+    "path": "/verbs/read/",
+    "fetchTime": "2026-12-05T00:31:44.076Z",
+    "lighthouseVersion": "13.7.0",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "formFactor": "mobile",
+    "throttlingMethod": "simulate",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "first-contentful-paint": {
+        "value": 750.9168999999999,
+        "unit": "millisecond",
+        "display": "0.8 s"
+      },
+      "largest-contentful-paint": {
+        "value": 750.9168999999999,
+        "unit": "millisecond",
+        "display": "0.8 s"
+      },
+      "cumulative-layout-shift": {
+        "value": 0,
+        "unit": "unitless",
+        "display": "0"
+      },
+      "total-blocking-time": {
+        "value": 0,
+        "unit": "millisecond",
+        "display": "0 ms"
+      }
+    },
+    "limitations": [
+      "Local Python static server; deployment latency, compression, CDN and real-user INP not measured.",
+      "Single mobile simulated-throttling lab run; scores vary."
+    ],
+    "remainingDiagnostics": [
+      "cache-insight",
+      "document-latency-insight",
+      "network-dependency-tree-insight",
+      "render-blocking-insight"
+    ]
+  }
+]

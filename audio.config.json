@@ -1,0 +1,12 @@
+{
+  "$comment": "Cấu hình tạo audio cho mọi dạng động từ. Sửa xong chạy: npm run audio. Xem scripts/generate-audio.mjs.",
+  "voice": "Samantha",
+  "rate": 150,
+  "bitrate": 64000,
+  "outDir": "public/audio/words",
+  "manifest": "src/data/audio-manifest.json",
+  "speakAs": {
+    "$comment": "Chính tả gợi âm cho từ cùng chính tả nhưng khác cách đọc: { id: { v1|v2|v3: văn bản đọc } }.",
+    "read": { "v1": "reed", "v2": "red", "v3": "red" }
+  }
+}

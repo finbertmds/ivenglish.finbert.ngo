@@ -1,0 +1,15 @@
+bucket_name   = "ivenglish.finbert.ngo" # Created by Terraform; must not exist yet.
+bucket_region = "ap-southeast-2"
+domain_name   = "ivenglish.finbert.ngo"
+
+# Zone ID of finbert.ngo (Cloudflare → finbert.ngo → Overview), or set TF_VAR_cloudflare_zone_id.
+# cloudflare_zone_id = "YOUR_32_CHARACTER_ZONE_ID"
+# Supply the API token only via CLOUDFLARE_API_TOKEN.
+
+website_prefix = "website"
+
+# IAM user whose access keys are stored in GitHub secrets; leave empty to attach the policy yourself.
+deploy_iam_user = ""
+
+# Set true once CloudFront and published content pass verification.
+manage_website_dns = false

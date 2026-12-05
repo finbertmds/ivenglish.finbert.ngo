@@ -1,0 +1,922 @@
+{
+  "generator": {
+    "voice": "Samantha",
+    "rate": 150,
+    "bitrate": 64000
+  },
+  "audio": {
+    "be": {
+      "v1": {
+        "be": "audio/words/be.m4a"
+      },
+      "v2": {
+        "was": "audio/words/was.m4a",
+        "were": "audio/words/were.m4a"
+      },
+      "v3": {
+        "been": "audio/words/been.m4a"
+      }
+    },
+    "become": {
+      "v1": {
+        "become": "audio/words/become.m4a"
+      },
+      "v2": {
+        "became": "audio/words/became.m4a"
+      },
+      "v3": {
+        "become": "audio/words/become.m4a"
+      }
+    },
+    "begin": {
+      "v1": {
+        "begin": "audio/words/begin.m4a"
+      },
+      "v2": {
+        "began": "audio/words/began.m4a"
+      },
+      "v3": {
+        "begun": "audio/words/begun.m4a"
+      }
+    },
+    "break": {
+      "v1": {
+        "break": "audio/words/break.m4a"
+      },
+      "v2": {
+        "broke": "audio/words/broke.m4a"
+      },
+      "v3": {
+        "broken": "audio/words/broken.m4a"
+      }
+    },
+    "bring": {
+      "v1": {
+        "bring": "audio/words/bring.m4a"
+      },
+      "v2": {
+        "brought": "audio/words/brought.m4a"
+      },
+      "v3": {
+        "brought": "audio/words/brought.m4a"
+      }
+    },
+    "build": {
+      "v1": {
+        "build": "audio/words/build.m4a"
+      },
+      "v2": {
+        "built": "audio/words/built.m4a"
+      },
+      "v3": {
+        "built": "audio/words/built.m4a"
+      }
+    },
+    "buy": {
+      "v1": {
+        "buy": "audio/words/buy.m4a"
+      },
+      "v2": {
+        "bought": "audio/words/bought.m4a"
+      },
+      "v3": {
+        "bought": "audio/words/bought.m4a"
+      }
+    },
+    "catch": {
+      "v1": {
+        "catch": "audio/words/catch.m4a"
+      },
+      "v2": {
+        "caught": "audio/words/caught.m4a"
+      },
+      "v3": {
+        "caught": "audio/words/caught.m4a"
+      }
+    },
+    "choose": {
+      "v1": {
+        "choose": "audio/words/choose.m4a"
+      },
+      "v2": {
+        "chose": "audio/words/chose.m4a"
+      },
+      "v3": {
+        "chosen": "audio/words/chosen.m4a"
+      }
+    },
+    "come": {
+      "v1": {
+        "come": "audio/words/come.m4a"
+      },
+      "v2": {
+        "came": "audio/words/came.m4a"
+      },
+      "v3": {
+        "come": "audio/words/come.m4a"
+      }
+    },
+    "cost": {
+      "v1": {
+        "cost": "audio/words/cost.m4a"
+      },
+      "v2": {
+        "cost": "audio/words/cost.m4a"
+      },
+      "v3": {
+        "cost": "audio/words/cost.m4a"
+      }
+    },
+    "cut": {
+      "v1": {
+        "cut": "audio/words/cut.m4a"
+      },
+      "v2": {
+        "cut": "audio/words/cut.m4a"
+      },
+      "v3": {
+        "cut": "audio/words/cut.m4a"
+      }
+    },
+    "do": {
+      "v1": {
+        "do": "audio/words/do.m4a"
+      },
+      "v2": {
+        "did": "audio/words/did.m4a"
+      },
+      "v3": {
+        "done": "audio/words/done.m4a"
+      }
+    },
+    "draw": {
+      "v1": {
+        "draw": "audio/words/draw.m4a"
+      },
+      "v2": {
+        "drew": "audio/words/drew.m4a"
+      },
+      "v3": {
+        "drawn": "audio/words/drawn.m4a"
+      }
+    },
+    "drink": {
+      "v1": {
+        "drink": "audio/words/drink.m4a"
+      },
+      "v2": {
+        "drank": "audio/words/drank.m4a"
+      },
+      "v3": {
+        "drunk": "audio/words/drunk.m4a"
+      }
+    },
+    "drive": {
+      "v1": {
+        "drive": "audio/words/drive.m4a"
+      },
+      "v2": {
+        "drove": "audio/words/drove.m4a"
+      },
+      "v3": {
+        "driven": "audio/words/driven.m4a"
+      }
+    },
+    "eat": {
+      "v1": {
+        "eat": "audio/words/eat.m4a"
+      },
+      "v2": {
+        "ate": "audio/words/ate.m4a"
+      },
+      "v3": {
+        "eaten": "audio/words/eaten.m4a"
+      }
+    },
+    "fall": {
+      "v1": {
+        "fall": "audio/words/fall.m4a"
+      },
+      "v2": {
+        "fell": "audio/words/fell.m4a"
+      },
+      "v3": {
+        "fallen": "audio/words/fallen.m4a"
+      }
+    },
+    "feel": {
+      "v1": {
+        "feel": "audio/words/feel.m4a"
+      },
+      "v2": {
+        "felt": "audio/words/felt.m4a"
+      },
+      "v3": {
+        "felt": "audio/words/felt.m4a"
+      }
+    },
+    "fight": {
+      "v1": {
+        "fight": "audio/words/fight.m4a"
+      },
+      "v2": {
+        "fought": "audio/words/fought.m4a"
+      },
+      "v3": {
+        "fought": "audio/words/fought.m4a"
+      }
+    },
+    "find": {
+      "v1": {
+        "find": "audio/words/find.m4a"
+      },
+      "v2": {
+        "found": "audio/words/found.m4a"
+      },
+      "v3": {
+        "found": "audio/words/found.m4a"
+      }
+    },
+    "fly": {
+      "v1": {
+        "fly": "audio/words/fly.m4a"
+      },
+      "v2": {
+        "flew": "audio/words/flew.m4a"
+      },
+      "v3": {
+        "flown": "audio/words/flown.m4a"
+      }
+    },
+    "forget": {
+      "v1": {
+        "forget": "audio/words/forget.m4a"
+      },
+      "v2": {
+        "forgot": "audio/words/forgot.m4a"
+      },
+      "v3": {
+        "forgotten": "audio/words/forgotten.m4a"
+      }
+    },
+    "get": {
+      "v1": {
+        "get": "audio/words/get.m4a"
+      },
+      "v2": {
+        "got": "audio/words/got.m4a"
+      },
+      "v3": {
+        "got": "audio/words/got.m4a",
+        "gotten": "audio/words/gotten.m4a"
+      }
+    },
+    "give": {
+      "v1": {
+        "give": "audio/words/give.m4a"
+      },
+      "v2": {
+        "gave": "audio/words/gave.m4a"
+      },
+      "v3": {
+        "given": "audio/words/given.m4a"
+      }
+    },
+    "go": {
+      "v1": {
+        "go": "audio/words/go.m4a"
+      },
+      "v2": {
+        "went": "audio/words/went.m4a"
+      },
+      "v3": {
+        "gone": "audio/words/gone.m4a"
+      }
+    },
+    "grow": {
+      "v1": {
+        "grow": "audio/words/grow.m4a"
+      },
+      "v2": {
+        "grew": "audio/words/grew.m4a"
+      },
+      "v3": {
+        "grown": "audio/words/grown.m4a"
+      }
+    },
+    "have": {
+      "v1": {
+        "have": "audio/words/have.m4a"
+      },
+      "v2": {
+        "had": "audio/words/had.m4a"
+      },
+      "v3": {
+        "had": "audio/words/had.m4a"
+      }
+    },
+    "hear": {
+      "v1": {
+        "hear": "audio/words/hear.m4a"
+      },
+      "v2": {
+        "heard": "audio/words/heard.m4a"
+      },
+      "v3": {
+        "heard": "audio/words/heard.m4a"
+      }
+    },
+    "hit": {
+      "v1": {
+        "hit": "audio/words/hit.m4a"
+      },
+      "v2": {
+        "hit": "audio/words/hit.m4a"
+      },
+      "v3": {
+        "hit": "audio/words/hit.m4a"
+      }
+    },
+    "hurt": {
+      "v1": {
+        "hurt": "audio/words/hurt.m4a"
+      },
+      "v2": {
+        "hurt": "audio/words/hurt.m4a"
+      },
+      "v3": {
+        "hurt": "audio/words/hurt.m4a"
+      }
+    },
+    "keep": {
+      "v1": {
+        "keep": "audio/words/keep.m4a"
+      },
+      "v2": {
+        "kept": "audio/words/kept.m4a"
+      },
+      "v3": {
+        "kept": "audio/words/kept.m4a"
+      }
+    },
+    "know": {
+      "v1": {
+        "know": "audio/words/know.m4a"
+      },
+      "v2": {
+        "knew": "audio/words/knew.m4a"
+      },
+      "v3": {
+        "known": "audio/words/known.m4a"
+      }
+    },
+    "lead": {
+      "v1": {
+        "lead": "audio/words/lead.m4a"
+      },
+      "v2": {
+        "led": "audio/words/led.m4a"
+      },
+      "v3": {
+        "led": "audio/words/led.m4a"
+      }
+    },
+    "learn": {
+      "v1": {
+        "learn": "audio/words/learn.m4a"
+      },
+      "v2": {
+        "learned": "audio/words/learned.m4a",
+        "learnt": "audio/words/learnt.m4a"
+      },
+      "v3": {
+        "learned": "audio/words/learned.m4a",
+        "learnt": "audio/words/learnt.m4a"
+      }
+    },
+    "leave": {
+      "v1": {
+        "leave": "audio/words/leave.m4a"
+      },
+      "v2": {
+        "left": "audio/words/left.m4a"
+      },
+      "v3": {
+        "left": "audio/words/left.m4a"
+      }
+    },
+    "let": {
+      "v1": {
+        "let": "audio/words/let.m4a"
+      },
+      "v2": {
+        "let": "audio/words/let.m4a"
+      },
+      "v3": {
+        "let": "audio/words/let.m4a"
+      }
+    },
+    "lose": {
+      "v1": {
+        "lose": "audio/words/lose.m4a"
+      },
+      "v2": {
+        "lost": "audio/words/lost.m4a"
+      },
+      "v3": {
+        "lost": "audio/words/lost.m4a"
+      }
+    },
+    "make": {
+      "v1": {
+        "make": "audio/words/make.m4a"
+      },
+      "v2": {
+        "made": "audio/words/made.m4a"
+      },
+      "v3": {
+        "made": "audio/words/made.m4a"
+      }
+    },
+    "meet": {
+      "v1": {
+        "meet": "audio/words/meet.m4a"
+      },
+      "v2": {
+        "met": "audio/words/met.m4a"
+      },
+      "v3": {
+        "met": "audio/words/met.m4a"
+      }
+    },
+    "overcome": {
+      "v1": {
+        "overcome": "audio/words/overcome.m4a"
+      },
+      "v2": {
+        "overcame": "audio/words/overcame.m4a"
+      },
+      "v3": {
+        "overcome": "audio/words/overcome.m4a"
+      }
+    },
+    "pay": {
+      "v1": {
+        "pay": "audio/words/pay.m4a"
+      },
+      "v2": {
+        "paid": "audio/words/paid.m4a"
+      },
+      "v3": {
+        "paid": "audio/words/paid.m4a"
+      }
+    },
+    "put": {
+      "v1": {
+        "put": "audio/words/put.m4a"
+      },
+      "v2": {
+        "put": "audio/words/put.m4a"
+      },
+      "v3": {
+        "put": "audio/words/put.m4a"
+      }
+    },
+    "read": {
+      "v1": {
+        "read": "audio/words/reed.m4a"
+      },
+      "v2": {
+        "read": "audio/words/red.m4a"
+      },
+      "v3": {
+        "read": "audio/words/red.m4a"
+      }
+    },
+    "ride": {
+      "v1": {
+        "ride": "audio/words/ride.m4a"
+      },
+      "v2": {
+        "rode": "audio/words/rode.m4a"
+      },
+      "v3": {
+        "ridden": "audio/words/ridden.m4a"
+      }
+    },
+    "ring": {
+      "v1": {
+        "ring": "audio/words/ring.m4a"
+      },
+      "v2": {
+        "rang": "audio/words/rang.m4a"
+      },
+      "v3": {
+        "rung": "audio/words/rung.m4a"
+      }
+    },
+    "run": {
+      "v1": {
+        "run": "audio/words/run.m4a"
+      },
+      "v2": {
+        "ran": "audio/words/ran.m4a"
+      },
+      "v3": {
+        "run": "audio/words/run.m4a"
+      }
+    },
+    "say": {
+      "v1": {
+        "say": "audio/words/say.m4a"
+      },
+      "v2": {
+        "said": "audio/words/said.m4a"
+      },
+      "v3": {
+        "said": "audio/words/said.m4a"
+      }
+    },
+    "see": {
+      "v1": {
+        "see": "audio/words/see.m4a"
+      },
+      "v2": {
+        "saw": "audio/words/saw.m4a"
+      },
+      "v3": {
+        "seen": "audio/words/seen.m4a"
+      }
+    },
+    "sell": {
+      "v1": {
+        "sell": "audio/words/sell.m4a"
+      },
+      "v2": {
+        "sold": "audio/words/sold.m4a"
+      },
+      "v3": {
+        "sold": "audio/words/sold.m4a"
+      }
+    },
+    "send": {
+      "v1": {
+        "send": "audio/words/send.m4a"
+      },
+      "v2": {
+        "sent": "audio/words/sent.m4a"
+      },
+      "v3": {
+        "sent": "audio/words/sent.m4a"
+      }
+    },
+    "set": {
+      "v1": {
+        "set": "audio/words/set.m4a"
+      },
+      "v2": {
+        "set": "audio/words/set.m4a"
+      },
+      "v3": {
+        "set": "audio/words/set.m4a"
+      }
+    },
+    "shrink": {
+      "v1": {
+        "shrink": "audio/words/shrink.m4a"
+      },
+      "v2": {
+        "shrank": "audio/words/shrank.m4a"
+      },
+      "v3": {
+        "shrunk": "audio/words/shrunk.m4a"
+      }
+    },
+    "shut": {
+      "v1": {
+        "shut": "audio/words/shut.m4a"
+      },
+      "v2": {
+        "shut": "audio/words/shut.m4a"
+      },
+      "v3": {
+        "shut": "audio/words/shut.m4a"
+      }
+    },
+    "sing": {
+      "v1": {
+        "sing": "audio/words/sing.m4a"
+      },
+      "v2": {
+        "sang": "audio/words/sang.m4a"
+      },
+      "v3": {
+        "sung": "audio/words/sung.m4a"
+      }
+    },
+    "sink": {
+      "v1": {
+        "sink": "audio/words/sink.m4a"
+      },
+      "v2": {
+        "sank": "audio/words/sank.m4a"
+      },
+      "v3": {
+        "sunk": "audio/words/sunk.m4a"
+      }
+    },
+    "sit": {
+      "v1": {
+        "sit": "audio/words/sit.m4a"
+      },
+      "v2": {
+        "sat": "audio/words/sat.m4a"
+      },
+      "v3": {
+        "sat": "audio/words/sat.m4a"
+      }
+    },
+    "sleep": {
+      "v1": {
+        "sleep": "audio/words/sleep.m4a"
+      },
+      "v2": {
+        "slept": "audio/words/slept.m4a"
+      },
+      "v3": {
+        "slept": "audio/words/slept.m4a"
+      }
+    },
+    "speak": {
+      "v1": {
+        "speak": "audio/words/speak.m4a"
+      },
+      "v2": {
+        "spoke": "audio/words/spoke.m4a"
+      },
+      "v3": {
+        "spoken": "audio/words/spoken.m4a"
+      }
+    },
+    "spend": {
+      "v1": {
+        "spend": "audio/words/spend.m4a"
+      },
+      "v2": {
+        "spent": "audio/words/spent.m4a"
+      },
+      "v3": {
+        "spent": "audio/words/spent.m4a"
+      }
+    },
+    "steal": {
+      "v1": {
+        "steal": "audio/words/steal.m4a"
+      },
+      "v2": {
+        "stole": "audio/words/stole.m4a"
+      },
+      "v3": {
+        "stolen": "audio/words/stolen.m4a"
+      }
+    },
+    "swim": {
+      "v1": {
+        "swim": "audio/words/swim.m4a"
+      },
+      "v2": {
+        "swam": "audio/words/swam.m4a"
+      },
+      "v3": {
+        "swum": "audio/words/swum.m4a"
+      }
+    },
+    "take": {
+      "v1": {
+        "take": "audio/words/take.m4a"
+      },
+      "v2": {
+        "took": "audio/words/took.m4a"
+      },
+      "v3": {
+        "taken": "audio/words/taken.m4a"
+      }
+    },
+    "teach": {
+      "v1": {
+        "teach": "audio/words/teach.m4a"
+      },
+      "v2": {
+        "taught": "audio/words/taught.m4a"
+      },
+      "v3": {
+        "taught": "audio/words/taught.m4a"
+      }
+    },
+    "tell": {
+      "v1": {
+        "tell": "audio/words/tell.m4a"
+      },
+      "v2": {
+        "told": "audio/words/told.m4a"
+      },
+      "v3": {
+        "told": "audio/words/told.m4a"
+      }
+    },
+    "think": {
+      "v1": {
+        "think": "audio/words/think.m4a"
+      },
+      "v2": {
+        "thought": "audio/words/thought.m4a"
+      },
+      "v3": {
+        "thought": "audio/words/thought.m4a"
+      }
+    },
+    "throw": {
+      "v1": {
+        "throw": "audio/words/throw.m4a"
+      },
+      "v2": {
+        "threw": "audio/words/threw.m4a"
+      },
+      "v3": {
+        "thrown": "audio/words/thrown.m4a"
+      }
+    },
+    "write": {
+      "v1": {
+        "write": "audio/words/write.m4a"
+      },
+      "v2": {
+        "wrote": "audio/words/wrote.m4a"
+      },
+      "v3": {
+        "written": "audio/words/written.m4a"
+      }
+    }
+  },
+  "texts": {
+    "audio/words/be.m4a": "be",
+    "audio/words/was.m4a": "was",
+    "audio/words/were.m4a": "were",
+    "audio/words/been.m4a": "been",
+    "audio/words/become.m4a": "become",
+    "audio/words/became.m4a": "became",
+    "audio/words/begin.m4a": "begin",
+    "audio/words/began.m4a": "began",
+    "audio/words/begun.m4a": "begun",
+    "audio/words/break.m4a": "break",
+    "audio/words/broke.m4a": "broke",
+    "audio/words/broken.m4a": "broken",
+    "audio/words/bring.m4a": "bring",
+    "audio/words/brought.m4a": "brought",
+    "audio/words/build.m4a": "build",
+    "audio/words/built.m4a": "built",
+    "audio/words/buy.m4a": "buy",
+    "audio/words/bought.m4a": "bought",
+    "audio/words/catch.m4a": "catch",
+    "audio/words/caught.m4a": "caught",
+    "audio/words/choose.m4a": "choose",
+    "audio/words/chose.m4a": "chose",
+    "audio/words/chosen.m4a": "chosen",
+    "audio/words/come.m4a": "come",
+    "audio/words/came.m4a": "came",
+    "audio/words/cost.m4a": "cost",
+    "audio/words/cut.m4a": "cut",
+    "audio/words/do.m4a": "do",
+    "audio/words/did.m4a": "did",
+    "audio/words/done.m4a": "done",
+    "audio/words/draw.m4a": "draw",
+    "audio/words/drew.m4a": "drew",
+    "audio/words/drawn.m4a": "drawn",
+    "audio/words/drink.m4a": "drink",
+    "audio/words/drank.m4a": "drank",
+    "audio/words/drunk.m4a": "drunk",
+    "audio/words/drive.m4a": "drive",
+    "audio/words/drove.m4a": "drove",
+    "audio/words/driven.m4a": "driven",
+    "audio/words/eat.m4a": "eat",
+    "audio/words/ate.m4a": "ate",
+    "audio/words/eaten.m4a": "eaten",
+    "audio/words/fall.m4a": "fall",
+    "audio/words/fell.m4a": "fell",
+    "audio/words/fallen.m4a": "fallen",
+    "audio/words/feel.m4a": "feel",
+    "audio/words/felt.m4a": "felt",
+    "audio/words/fight.m4a": "fight",
+    "audio/words/fought.m4a": "fought",
+    "audio/words/find.m4a": "find",
+    "audio/words/found.m4a": "found",
+    "audio/words/fly.m4a": "fly",
+    "audio/words/flew.m4a": "flew",
+    "audio/words/flown.m4a": "flown",
+    "audio/words/forget.m4a": "forget",
+    "audio/words/forgot.m4a": "forgot",
+    "audio/words/forgotten.m4a": "forgotten",
+    "audio/words/get.m4a": "get",
+    "audio/words/got.m4a": "got",
+    "audio/words/gotten.m4a": "gotten",
+    "audio/words/give.m4a": "give",
+    "audio/words/gave.m4a": "gave",
+    "audio/words/given.m4a": "given",
+    "audio/words/go.m4a": "go",
+    "audio/words/went.m4a": "went",
+    "audio/words/gone.m4a": "gone",
+    "audio/words/grow.m4a": "grow",
+    "audio/words/grew.m4a": "grew",
+    "audio/words/grown.m4a": "grown",
+    "audio/words/have.m4a": "have",
+    "audio/words/had.m4a": "had",
+    "audio/words/hear.m4a": "hear",
+    "audio/words/heard.m4a": "heard",
+    "audio/words/hit.m4a": "hit",
+    "audio/words/hurt.m4a": "hurt",
+    "audio/words/keep.m4a": "keep",
+    "audio/words/kept.m4a": "kept",
+    "audio/words/know.m4a": "know",
+    "audio/words/knew.m4a": "knew",
+    "audio/words/known.m4a": "known",
+    "audio/words/lead.m4a": "lead",
+    "audio/words/led.m4a": "led",
+    "audio/words/learn.m4a": "learn",
+    "audio/words/learned.m4a": "learned",
+    "audio/words/learnt.m4a": "learnt",
+    "audio/words/leave.m4a": "leave",
+    "audio/words/left.m4a": "left",
+    "audio/words/let.m4a": "let",
+    "audio/words/lose.m4a": "lose",
+    "audio/words/lost.m4a": "lost",
+    "audio/words/make.m4a": "make",
+    "audio/words/made.m4a": "made",
+    "audio/words/meet.m4a": "meet",
+    "audio/words/met.m4a": "met",
+    "audio/words/overcome.m4a": "overcome",
+    "audio/words/overcame.m4a": "overcame",
+    "audio/words/pay.m4a": "pay",
+    "audio/words/paid.m4a": "paid",
+    "audio/words/put.m4a": "put",
+    "audio/words/reed.m4a": "reed",
+    "audio/words/red.m4a": "red",
+    "audio/words/ride.m4a": "ride",
+    "audio/words/rode.m4a": "rode",
+    "audio/words/ridden.m4a": "ridden",
+    "audio/words/ring.m4a": "ring",
+    "audio/words/rang.m4a": "rang",
+    "audio/words/rung.m4a": "rung",
+    "audio/words/run.m4a": "run",
+    "audio/words/ran.m4a": "ran",
+    "audio/words/say.m4a": "say",
+    "audio/words/said.m4a": "said",
+    "audio/words/see.m4a": "see",
+    "audio/words/saw.m4a": "saw",
+    "audio/words/seen.m4a": "seen",
+    "audio/words/sell.m4a": "sell",
+    "audio/words/sold.m4a": "sold",
+    "audio/words/send.m4a": "send",
+    "audio/words/sent.m4a": "sent",
+    "audio/words/set.m4a": "set",
+    "audio/words/shrink.m4a": "shrink",
+    "audio/words/shrank.m4a": "shrank",
+    "audio/words/shrunk.m4a": "shrunk",
+    "audio/words/shut.m4a": "shut",
+    "audio/words/sing.m4a": "sing",
+    "audio/words/sang.m4a": "sang",
+    "audio/words/sung.m4a": "sung",
+    "audio/words/sink.m4a": "sink",
+    "audio/words/sank.m4a": "sank",
+    "audio/words/sunk.m4a": "sunk",
+    "audio/words/sit.m4a": "sit",
+    "audio/words/sat.m4a": "sat",
+    "audio/words/sleep.m4a": "sleep",
+    "audio/words/slept.m4a": "slept",
+    "audio/words/speak.m4a": "speak",
+    "audio/words/spoke.m4a": "spoke",
+    "audio/words/spoken.m4a": "spoken",
+    "audio/words/spend.m4a": "spend",
+    "audio/words/spent.m4a": "spent",
+    "audio/words/steal.m4a": "steal",
+    "audio/words/stole.m4a": "stole",
+    "audio/words/stolen.m4a": "stolen",
+    "audio/words/swim.m4a": "swim",
+    "audio/words/swam.m4a": "swam",
+    "audio/words/swum.m4a": "swum",
+    "audio/words/take.m4a": "take",
+    "audio/words/took.m4a": "took",
+    "audio/words/taken.m4a": "taken",
+    "audio/words/teach.m4a": "teach",
+    "audio/words/taught.m4a": "taught",
+    "audio/words/tell.m4a": "tell",
+    "audio/words/told.m4a": "told",
+    "audio/words/think.m4a": "think",
+    "audio/words/thought.m4a": "thought",
+    "audio/words/throw.m4a": "throw",
+    "audio/words/threw.m4a": "threw",
+    "audio/words/thrown.m4a": "thrown",
+    "audio/words/write.m4a": "write",
+    "audio/words/wrote.m4a": "wrote",
+    "audio/words/written.m4a": "written"
+  }
+}
