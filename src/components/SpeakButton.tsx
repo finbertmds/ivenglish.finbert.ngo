@@ -22,6 +22,7 @@ export function SpeakButton({ verbId, form, word, hotkey }: Props) {
   return (
     <Btn
       hotkey={hotkey}
+      focusOnHotkey={false}
       className={`speak ${state}`}
       onClick={play}
       aria-label={`Nghe ${FORM_LABEL[form]}: ${word}`}
